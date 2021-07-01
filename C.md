@@ -27,7 +27,7 @@ We all love C++.
 We have 8 books.
 ```
 
-* cin 像是 scanf() <br>
+* cin 像是 scanf()，下面是範例: <br>
 1. intput:
 ```
 #include <iostream>
