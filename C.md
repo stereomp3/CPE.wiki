@@ -3,7 +3,7 @@ Main language for CPE test <br> <br>
 # cout&cin
 
 * cout 像是 printf，下面是範例: <br>
-input:
+1. input:
 ```
 #include <iostream>
 #include <cstdlib>
@@ -18,7 +18,7 @@ int main(void)
    cout << "We have "<<(num1+num2)<<" books. "<<endl;
 }
 ```
-output:
+2. output:
 ```
 I love C++.
 You love C++, too.
