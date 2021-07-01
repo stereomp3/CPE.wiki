@@ -37,10 +37,10 @@ int main(void)
    int x, y;
 
    cout << "Input frist integer";
-   cin >> x;//讀取鍵盤中的整數，並存放
+   cin >> x;                                //讀取鍵盤中的整數，並存放
    cout << "Input second integer";
    cin >> y;
-   cout << x <<"+"<< y <<"="<< x+y <<endl;//兩數相加
+   cout << x <<"+"<< y <<"="<< x+y <<endl;  //兩數相加
    system("pause");
    return 0;
 }
