@@ -24,6 +24,7 @@ We all love C++.
  I have 5 books.
 We have 8 books.
 ```
+<hr>
 
 * cin 像是 scanf()，下面是範例: <br>
 1. intput:
