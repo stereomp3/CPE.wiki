@@ -1,5 +1,3 @@
-Main language for CPE test <br> <br>
-
 # cout&cin
 
 * cout 像是 printf()，下面是範例: <br>
