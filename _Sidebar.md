@@ -1,3 +1,3 @@
 * [Home](Home)
 * [C++](introduction)
-* [Function](usefulfunction)
+* [Function](useful-function)
