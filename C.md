@@ -1,6 +1,7 @@
 Main language for CPE test <br> <br>
 
-# cin&cout
+# cout&cin
+* cout
 
 input:
 ```
