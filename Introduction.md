@@ -10,7 +10,7 @@ int main(void)
 {
    int num1 = 5, num2 = 3;
 
-   cout << "I love C++." << endl << "You love C++, too.\n";
+   cout << "I love C++." << endl << "You love C++, too.\n"; //endl等價於\n
    cout << "We all love C++." << "\n";
    cout << " I have "<< num1 <<" books."<<endl;
    cout << "We have "<<(num1+num2)<<" books. "<<endl;
