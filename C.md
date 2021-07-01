@@ -2,6 +2,7 @@ Main language for CPE test <br> <br>
 
 # cout&cin
 
+cout 像是 printf，下面是範例:
 input:
 ```
 #include <iostream>
@@ -25,3 +26,5 @@ We all love C++.
  I have 5 books.
 We have 8 books.
 ```
+
+
