@@ -1,0 +1,27 @@
+Main language for CPE test <br> <br>
+
+# cin&cout
+
+input:
+```
+#include <iostream>
+#include <cstdlib>
+using namespace std;
+int main(void)
+{
+   int num1 = 5, num2 = 3;
+
+   cout << "I love C++." << endl << "You love C++, too.\n";
+   cout << "We all love C++." << "\n";
+   cout << " I have "<< num1 <<" books."<<endl;
+   cout << "We have "<<(num1+num2)<<" books. "<<endl;
+}
+```
+output:
+```
+I love C++.
+You love C++, too.
+We all love C++.
+ I have 5 books.
+We have 8 books.
+```
