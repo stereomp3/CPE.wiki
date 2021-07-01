@@ -30,9 +30,28 @@ We have 8 books.
 * cin 像是 scanf() <br>
 1. intput:
 ```
+#include <iostream>
+#include <cstdlib>
+using namespace std;
+int main(void)
+{
+   int x, y;
+
+   cout << "Input frist integer";
+   cin >> x;//讀取鍵盤中的整數，並存放
+   cout << "Input second integer";
+   cin >> y;
+   cout << x <<"+"<< y <<"="<< x+y <<endl;//兩數相加
+   system("pause");
+   return 0;
+}
 ```
 2. output:
 ```
+Input frist integer: 1
+Input second integer: 2
+1+2=3
+請按任意鍵繼續 . . .
 ```
 
 
