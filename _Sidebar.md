@@ -1,2 +1,2 @@
 * [Home](Home)
-* [C++](C++)
+* [C++](introduction)
