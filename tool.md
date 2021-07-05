@@ -13,3 +13,4 @@ while(cin >> n, n)
 ```
 
 * `i=func();`呼叫func()函數，並將回傳值給i存放 
+* sizeof(array) 可以表示矩陣數目
