@@ -60,4 +60,10 @@ Input two integer: 3 4
 ```
 
 * 指標
+```
+int *ptr, num = 20;
+ptr = &num
+
+// ptr是值(*ptr)的位置，&num是值(num)的位置
+```
    * 指標變數不論他只向的變數型態為何，都站4 bytes
