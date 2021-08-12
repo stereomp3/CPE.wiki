@@ -1,6 +1,6 @@
 # vector
 
-陣列排序，尋找陣列、反轉陣列
+* 陣列排序，尋找陣列、反轉陣列
 
 ```
 #include <algorithm> // sort、 find
@@ -44,6 +44,8 @@ output:
 沒有搜尋值
 98 80 66 55 41 31 30 21 12 11
 ```
+
+* 
 # string
 8-35
 
@@ -60,4 +62,5 @@ Un9、Un10
 ## 參考網站
 
 [使用vector](https://openhome.cc/Gossip/CppGossip/vector1.html) <br>
-[ping不見路: STL vector效率小記](https://openhome.cc/Gossip/CppGossip/vector1.html)
+[C++ 迭代器 iterator](https://crmne0707.pixnet.net/blog/post/318479072-c%2B%2B-%E8%BF%AD%E4%BB%A3%E5%99%A8-iterator) <br>
+[ping不見路: STL vector效率小記](http://pingyeh.blogspot.com/2011/09/stl-vector.html) <br>
