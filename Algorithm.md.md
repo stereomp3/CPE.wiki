@@ -52,8 +52,13 @@ cout << n << endl;
    > 對vector進行複製，符合條件回傳陣列給vector，可把copy_if傳入迭代器裡或auto變數裡面 
 
 
-* remove_if(): 
-   > 對vector進行升序排列
+* remove_if(vec.begin(), vec.end(), 存放複製的第一個元素, lambda運算式): 
+   > remove_if 並不是真的把元素從原容器去除了，它只是將要去除的元素往後移，然後傳回這些元素的起點，如果這些元素你真的不要了，可以使用 vector 的 erase 方法
+
+
+* transform(vec.begin(), vec.end(), 存放複製的第一個元素, lambda運算式);
+   > 一級函式的語言中愛談的 map，在 C++ 中可以使用 tranform 來解決
+
 
 ## demo01: 陣列排序、尋找陣列、反轉陣列
 
