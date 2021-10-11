@@ -1,6 +1,6 @@
 # vector
 
-## demo01
+## demo01: 訪問容器成員
 
 input:
 ```c++
@@ -30,7 +30,7 @@ output:
 ```
 <hr>
 
-## demo02
+## demo02: 可變動陣列
 
 input:
 ```c++
@@ -42,7 +42,7 @@ int main() {
     vector<int> number;
 
     for(int i = 0; i < 10; i++) {
-        number.push_back(i);
+        number.push_back(i);  //
     }
 
     while(!number.empty()) {
