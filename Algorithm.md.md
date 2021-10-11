@@ -137,7 +137,7 @@ output:
 
 <hr>
 
-## demo02: 尋找首個奇數 (類似python filter(函數, 可迭代對象):)
+## demo02: 尋找首個奇數 (類似python filter(函數, 可迭代對象)):
 
 input:
 ```c++
