@@ -13,7 +13,7 @@
    > 對vector進行查找，search可從終端輸入，可把find傳入迭代器裡面 
 
 
-* find_if(vec.begin(), vec.end(), [] (int n) { return n % 2; } /*符合條件回傳*/): 
+* find_if(vec.begin(), vec.end(), [] (int n) { return n % 2; } // 符合條件回傳 //): 
    > 對vector進行升序排列
 
 
