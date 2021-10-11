@@ -80,7 +80,7 @@ output:
 12
 ```
 
-> 如果想要尋找多個，可以用vector的迭代功能和erase，打印所有偶數(但erase會刪除到原先的矩陣)
+> 如果想要尋找多個偶數，可以用vector的迭代功能和erase，打印所有偶數(但erase會刪除到原先的矩陣)
 ```c++
 #include <algorithm>
 #include <iostream>
