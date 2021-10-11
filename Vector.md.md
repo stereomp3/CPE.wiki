@@ -125,10 +125,10 @@ using namespace std;
 int main() {
     vector<int> number = {10, 20, 30};
 
-    for(vector<int>::iterator it = number.begin();
-        it != number.end();
+    for(vector<int>::iterator it = number.begin();  // 建立一個迭代器，從number的第一個位置開始
+        it != number.end(); 
         it++) {
-        auto n = *it;
+        auto n = *it;  // 取迭代器裡面的值 &是取地址
         cout << n << endl;
     }
 
