@@ -1,6 +1,6 @@
 * [Home](Home)
 * [C++](introduction)
-* [好用功能](tool)
+* [tool](tool)
 * [Vector](Vector.md)
 * [String](String.md)
 * [Algorithm](Algorithm.md)
