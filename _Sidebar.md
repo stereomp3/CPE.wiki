@@ -2,3 +2,8 @@
 * [C++](introduction)
 * [Function](useful-function)
 * [好用功能](tool)
+* [Vector](Vector.md)
+* [String](String.md)
+* [Algorithm](Algorithm.md)
+* [Map](Map.md)
+* [Pointer](Pointer.md)
