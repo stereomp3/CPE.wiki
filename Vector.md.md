@@ -77,12 +77,12 @@ int main() {
     vector<int> number;
 
     for(int i = 0; i < 10; i++) {
-        number.push_back(i);  //
+        number.push_back(i);  // 新增元素至最尾端
     }
 
     while(!number.empty()) {
-        int n = number.back();
-        number.pop_back();
+        int n = number.back();  // 把最後一個元素存到n
+        number.pop_back();  // 把最後一個元素刪除
         cout << n << endl;
     }
 
