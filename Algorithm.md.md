@@ -3,17 +3,21 @@
 ## algorithm 常用功能
 * sort(vec.begin(), vec.end()): 
    > 對vector進行升序排列
+
 * reverse(vec.begin(), vec.end()): 
    > 對vector進行反轉
+
 * find(vec.begin(), vec.end(), search): 
    > 對vector進行查找，search可從終端輸入，可把find傳入迭代器裡面 
+
 * find_if(): 
    > 對vector進行升序排列
-* copy_if(number.begin(), number.end(), dest.begin(), [] (int n) { return n % 2; }): 
+
+* copy_if(number.begin(), number.end(), 複製存放的第一個元素(如果存放陣列不夠大會報錯), [] (int n) { return n % 2; } /* 條件符合回傳 */): 
    > 對vector進行升序排列
 
-* remove_if(): 對vector進行升序排列
-
+* remove_if(): 
+   > 對vector進行升序排列
 
 ## demo01: 陣列排序、尋找陣列、反轉陣列
 
