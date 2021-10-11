@@ -1,6 +1,6 @@
 # algorithm
 
-## demo01: 陣列排序，尋找陣列、反轉陣列
+## demo01: 陣列排序、尋找陣列、反轉陣列
 
 input:
 ```c++
@@ -23,6 +23,7 @@ int main() {
     int search = 0;
     cin >> search;
 
+    // 尋找
     vector<int>::iterator it = find(number.begin(), number.end(), search);
     cout << (it != number.end() ? "找到" : "沒有")
          << "搜尋值" 
