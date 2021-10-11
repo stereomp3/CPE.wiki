@@ -1,5 +1,27 @@
 # algorithm
 
+## lambda運算式
+* 抓取方式
+   1. []：只有兩個中括號，完全不抓取外部的變數。
+   2. [=]：所有的變數都以傳值（by value）的方式抓取。
+   3. [&]：所有的變數都以傳參考（by reference）的方式抓取。
+   4. [x, &y]：x 變數使用傳值、y 變數使用傳參考。
+   5. [=, &y]：除了 y 變數使用傳參考之外，其餘的變數皆使用傳值的方式。
+   6. [&, x]：除了 x 變數使用傳值之外，其餘的變數皆使用傳參考的方式。
+
+```c++
+
+// 不寫參不傳參
+[](void) { cout << "Hello, Lambda" << endl; };  //void可寫可不寫
+
+
+int n;
+cout << n << endl;
+// 變成lambda 運算式 // 寫參傳參
+[](int n) { cout << n << endl; }
+```
+
+
 ## algorithm 常用功能
 * sort(vec.begin(), vec.end()): 
    > 對vector進行升序排列
@@ -9,16 +31,20 @@
    > 對vector進行反轉
 
 
+* for_each(vec.begin(), vec.end(), lambda運算式):
+   > 可以對vector裡面的每個元素進行操作
+
+
 * find(vec.begin(), vec.end(), search): 
-   > 對vector進行查找，search可從終端輸入，可把find傳入迭代器裡面 
+   > 對vector進行查找，search可從終端輸入，可把find傳入迭代器裡或auto變數裡面 
 
 
-* find_if(vec.begin(), vec.end(), [] (int n) { return n % 2; } // 符合條件回傳 //): 
-   > 對vector進行升序排列
+* find_if(vec.begin(), vec.end(), lambda運算式): 
+   > 對vector進行查找，找到條件滿足就回傳，可把find_if傳入迭代器或auto變數裡面
 
 
-* copy_if(vec.begin(), vec.end(), 存放複製的第一個元素(如果存放陣列不夠大會報錯), [] (int n) { return n % 2; } ):
-   > 對vector進行升序排列
+* copy_if(vec.begin(), vec.end(), 存放複製的第一個元素(如果存放陣列不夠大會報錯), lambda運算式 ):
+   > 對vector進行複製，符合條件回傳陣列給vector，可把copy_if傳入迭代器裡或auto變數裡面 
 
 
 * remove_if(): 
