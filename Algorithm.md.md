@@ -1,7 +1,8 @@
 # algorithm
 
-* 陣列排序，尋找陣列、反轉陣列
+## demo01: 陣列排序，尋找陣列、反轉陣列
 
+input:
 ```c++
 #include <algorithm> // sort、 find
 #include <iostream> 
@@ -43,4 +44,35 @@ output:
 輸入搜尋值：22
 沒有搜尋值
 98 80 66 55 41 31 30 21 12 11
+```
+
+## demo02: 尋找首個偶數
+
+input:
+```c++
+#include <algorithm>
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<int> number = {11, 12, 21, 30, 31, 41, 55, 66, 80, 98};
+
+    auto p = find_if(number.begin(), number.end(), [] (int n) { return n % 2 == 0; });  // return 判斷條件，符合就回傳
+
+    if(p != number.end()) {  // 如果p在陣列裡，就打印
+        cout << *p << endl;
+    }
+    else {
+        cout << "no odd" << endl;
+    }
+
+    return 0;
+}
+
+```
+
+output:
+```c++
+12
 ```
