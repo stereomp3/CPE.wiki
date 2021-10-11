@@ -6,11 +6,14 @@ input:
 using namespace std;
 
 int main() {
-    vector<int> number = {10, 20, 30};
+    vector<int> number = {10, 20, 30}; //建立容器
 
-    for(auto n : number) {
+    for(auto n : number) {     // 利用 for range，可以循序地走訪 vector 中的元素，
         cout << n << endl;
     }
+    /*for(int i = 0; i < number.size(); i++) {  // 也可以這樣寫，跟上面的效果一樣，number.size()可以取出陣列長度，跟python裡面len()用法很像
+        cout << number[i] << endl;
+    }*/
 
     return 0;
 }
