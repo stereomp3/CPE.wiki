@@ -80,4 +80,28 @@ output:
 12
 ```
 
+> 如果想要尋找多個，可以用vector的迭代功能和erase打印所有偶數
+```c++
+#include <algorithm>
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<int> number = {11, 12, 21, 30, 31, 41, 55, 66, 80, 98};
+
+    for(vector<int>::iterator it = number.begin(); it != number.end(); it++){
+        auto p = find_if(number.begin(), number.end(), [] (int n) { return n % 2 == 0; });
+        if(p != number.end()) {
+            cout << *p << endl;
+            number.erase(p);
+        }
+        else {
+            cout << "no odd" << endl;
+        }
+    }
+    return 0;
+}
+```
+
 <hr>
