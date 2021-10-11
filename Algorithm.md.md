@@ -1,8 +1,10 @@
 # algorithm
 
 ## algorithm 常用功能
-* sort(vec.begin(), vec.end()): 對vector進行升序排列
-* reverse(vec.begin(), vec.end()): 對vector進行反轉
+* sort(vec.begin(), vec.end()): 
+> 對vector進行升序排列
+* reverse(vec.begin(), vec.end()): 
+> 對vector進行反轉
 * find(vec.begin(), vec.end(), search): 對vector進行查找，search可從終端輸入，可把find傳入迭代器裡面 
 * find_if(): 
    對vector進行升序排列
