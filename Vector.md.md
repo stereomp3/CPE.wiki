@@ -131,7 +131,7 @@ int main() {
         auto n = *it;  // 取迭代器裡面的值 &是取地址
         cout << n << endl;
     }
-   // for(auto n : number) { cout << n << " ";}   這個也等價於上面for迴圈
+   // for(auto n : number) { cout << n << endl;}   這個也等價於上面for迴圈
 
    // 如果使用 #include<algorithm>可以寫成這樣
    // for_each(number.begin(), number.end(), [](int n) { cout << n << endl; });
