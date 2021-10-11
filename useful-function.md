@@ -1,8 +1,18 @@
 # vector
 
-* 陣列排序，尋找陣列、反轉陣列
+
+# string
 
 ```
+```
+8-35
+
+
+# algorithm
+
+* 陣列排序，尋找陣列、反轉陣列
+
+```c++
 #include <algorithm> // sort、 find
 #include <iostream> 
 #include <vector>
@@ -38,7 +48,7 @@ int main() {
 }
 ```
 output:
-```
+```c++
 11 12 21 30 31 41 55 66 80 98
 輸入搜尋值：22
 沒有搜尋值
@@ -46,17 +56,6 @@ output:
 ```
 
 * 
-# string
-
-```
-```
-8-35
-
-
-# algorithm
-
-```
-```
 
 # map
 
