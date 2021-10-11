@@ -1,1 +1,46 @@
-123
+# algorithm
+
+* 陣列排序，尋找陣列、反轉陣列
+
+```c++
+#include <algorithm> // sort、 find
+#include <iostream> 
+#include <vector>
+using namespace std; 
+
+int main() { 
+    vector<int> number = {30, 12, 55, 31, 98, 11, 41, 80, 66, 21};
+
+    // 排序 
+    sort(number.begin(), number.end());
+    for(auto n : number) {
+        cout << n << " ";
+    }
+    cout << endl;
+
+    cout << "輸入搜尋值：";
+    int search = 0;
+    cin >> search;
+
+    vector<int>::iterator it = find(number.begin(), number.end(), search);
+    cout << (it != number.end() ? "找到" : "沒有")
+         << "搜尋值" 
+         << endl;
+
+    // 反轉 
+    reverse(number.begin(), number.end());
+    for(auto n : number) {
+        cout << n << " ";
+    }
+    cout << endl;
+
+    return 0; 
+}
+```
+output:
+```c++
+11 12 21 30 31 41 55 66 80 98
+輸入搜尋值：22
+沒有搜尋值
+98 80 66 55 41 31 30 21 12 11
+```
