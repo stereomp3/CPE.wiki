@@ -2,7 +2,7 @@
 
 * cout 像是 printf()，下面是範例: <br>
 1. input:
-```
+```c
 #include <iostream>
 #include <cstdlib>
 using namespace std;
