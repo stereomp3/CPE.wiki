@@ -166,8 +166,8 @@ int main() {
 #include <algorithm>
 #include <iostream> 
 #include <vector>
-#include <iterator> // 使用 iterator 的 back_inserter，這會包裹目標容器，目標容器必須支援 push_back 方法（例如 vector），
-                       傳回的迭代器若被用來指定值至對應位置時，底層會呼叫 push_back 方法在目標容器新增元素(使用這個是因為容量會影響copy_if的操作)。
+#include <iterator> /* 使用 iterator 的 back_inserter，這會包裹目標容器，目標容器必須支援 push_back 方法（例如 vector），
+                       傳回的迭代器若被用來指定值至對應位置時，底層會呼叫 push_back 方法在目標容器新增元素(使用這個是因為容量會影響copy_if的操作)。*/
 using namespace std; 
 
 int main() {    // 也可以使用這種寫法，輸出不變
