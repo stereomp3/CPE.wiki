@@ -132,7 +132,7 @@ int main() {
         cout << n << endl;
     }
    // 如果使用 #include<algorithm>可以直接完成上面的for迴圈
-   // for_each(number.begin(), number.end(), [](int n) { cout << n << " "; });
+   // for_each(number.begin(), number.end(), [](int n) { cout << n << endl; });
 
     return 0;
 }
