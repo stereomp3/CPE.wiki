@@ -1,6 +1,6 @@
 # vector
 
-![https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/vector01.png]
+![vector](https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/vector01.png)
 
 ## demo01: 訪問容器成員
 
