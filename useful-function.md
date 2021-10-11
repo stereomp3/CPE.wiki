@@ -1,4 +1,7 @@
 # vector
+
+## demo01
+
 input:
 ```c++
 #include <iostream>
@@ -25,6 +28,47 @@ output:
 20
 30
 ```
+<hr>
+
+## demo02
+
+input:
+```c++
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<int> number;
+
+    for(int i = 0; i < 10; i++) {
+        number.push_back(i);
+    }
+
+    while(!number.empty()) {
+        int n = number.back();
+        number.pop_back();
+        cout << n << endl;
+    }
+
+    return 0;
+}
+```
+output:
+```c++
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+```
+<hr>
+
 # string
 
 ```
