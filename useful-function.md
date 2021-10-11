@@ -1,12 +1,4 @@
 
-# pointer
-
-```
-```
-Un9、Un10
-
-
-
 ## 參考網站
 
 [使用vector](https://openhome.cc/Gossip/CppGossip/vector1.html) <br>
