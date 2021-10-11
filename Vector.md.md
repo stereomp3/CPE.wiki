@@ -2,6 +2,12 @@
 
 ![vector](https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/vector01.png)
 
+## vector特色
+* 可以儲存任意類型的變數，包括使用者自定義的資料型態
+* 支援隨機存取
+* 尾端增刪元素很快
+* 中間增刪元素比較費時
+
 ## demo01: 訪問容器成員
 
 input:
