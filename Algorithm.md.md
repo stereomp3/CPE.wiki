@@ -13,7 +13,7 @@
 * find_if(): 
    > 對vector進行升序排列
 
-`copy_if(number.begin(), number.end(), 複製存放的第一個元素(如果存放陣列不夠大會報錯), [] (int n) { return n % 2; } /* 條件符合回傳 */): `
+* copy_if(number.begin(), number.end(), 複製存放的第一個元素(如果存放陣列不夠大會報錯), [] (int n) { return n % 2; } ):
    > 對vector進行升序排列
 
 * remove_if(): 
