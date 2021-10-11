@@ -8,7 +8,7 @@
    對vector進行升序排列
 * copy_if(number.begin(), number.end(), dest.begin(), [] (int n) { return n % 2; }): 
 
-   -> 對vector進行升序排列
+   > 對vector進行升序排列
 
 * remove_if(): 對vector進行升序排列
 
