@@ -7,6 +7,33 @@
 * 支援隨機存取
 * 尾端增刪元素很快
 * 中間增刪元素比較費時
+* vector不保證stable iterator。因此存在一些造成 vector iterator 失效的操作。
+
+## vector用法
+1. 創建
+   * vector<類型> 變量名
+
+2. 添加
+   * 變量名.push_back() - 新增元素至 vector 的尾端，必要時會進行記憶體配置。
+   * 變量名.insert() - 插入一個或多個元素至 vector 內的任意位置。
+
+3. 刪除
+   * 變量名.pop_back() - 刪除 vector 最尾端的元素。
+   * 變量名.erase() - 刪除 vector 中一個或多個元素。
+   * 變量名.clear() - 清空所有元素。
+
+4. 獲取
+   * 變量名[i] - 存取索引值為 i 的元素值。
+   * 變量名.at(i) - 存取索引值為 i 的元素的值，
+   * 變量名.front() - 回傳 vector 第一個元素的值。
+   * 變量名.back() - 回傳 vector 最尾元素的值。
+
+5. 取得長度
+   * 變量名.empty() - 如果 vector 內部為空，則傳回 true 值。
+   * 變量名.size() - 取得 vector 目前持有的元素個數。
+   * 變量名.resize() - 改變 vector 目前持有的元素個數。
+   * 變量名.capacity() - 取得 vector 目前可容納的最大元素個數。這個方法與記憶體的配置有關，它通常只會增加，不會因為元素被刪減而隨之減少。
+   * 變量名.reserve() - 如有必要，可改變 vector 的容量大小（配置更多的記憶體）。在眾多的 STL 實做，容量只能增加，不可以減少。(重新配置／重設長度)
 
 ## demo01: 訪問容器成員
 
@@ -17,7 +44,7 @@ input:
 using namespace std;
 
 int main() {
-    vector<int> number = {10, 20, 30}; //建立容器
+    vector<int> number = {10, 20, 30}; //建立容器 
 
     for(auto n : number) {     // 利用 for range，可以循序地走訪 vector 中的元素，
         cout << n << endl;
