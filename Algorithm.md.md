@@ -1,5 +1,17 @@
 # algorithm
 
+## algorithm 常用功能
+* sort(vec.begin(), vec.end()): 對vector進行升序排列
+* reverse(vec.begin(), vec.end()): 對vector進行反轉
+* find(vec.begin(), vec.end(), search): 對vector進行查找，search可從終端輸入，可把find傳入迭代器裡面 
+* find_if(): 
+   對vector進行升序排列
+* copy_if(number.begin(), number.end(), dest.begin(), [] (int n) { return n % 2; }): 
+   對vector進行升序排列
+
+* remove_if(): 對vector進行升序排列
+
+
 ## demo01: 陣列排序、尋找陣列、反轉陣列
 
 input:
@@ -80,7 +92,64 @@ output:
 12
 ```
 
-> 如果想要尋找多個偶數，可以用vector的迭代功能和erase，打印所有偶數(但erase會刪除到原先的矩陣)
+<hr>
+
+## demo02: 尋找首個奇數 (類似python filter(函數, 可迭代對象):)
+
+input:
+```c++
+#include <algorithm>
+#include <iostream> 
+#include <vector>
+using namespace std; 
+
+int main() { 
+    vector<int> number = {11, 12, 21, 30, 31, 41, 55, 66, 80, 98};
+    vector<int> dest(number.size()); // 建立長度和number一樣的矩陣
+
+    auto destEnd = copy_if(
+        number.begin(), number.end(), dest.begin(), 
+        [] (int n) { return n % 2; }   // 這邊把條件過濾，filter出來的條件保留在新容器
+    ); 
+
+    // 11 21 31 41 55
+    for_each(dest.begin(), destEnd, [](int n) { cout << n << " "; }); //(容器開始, 容器結束, 函式)
+   
+    return 0; 
+}
+```
+
+```c++
+#include <algorithm>
+#include <iostream> 
+#include <vector>
+#include <iterator> // 使用 iterator 的 back_inserter，這會包裹目標容器，目標容器必須支援 push_back 方法（例如 vector），
+                       傳回的迭代器若被用來指定值至對應位置時，底層會呼叫 push_back 方法在目標容器新增元素(使用這個是因為容量會影響copy_if的操作)。
+using namespace std; 
+
+int main() {    // 也可以使用這種寫法，輸出不變
+    vector<int> number = {11, 12, 21, 30, 31, 41, 55, 66, 80, 98};
+    vector<int> dest;
+
+    copy_if(
+        number.begin(), number.end(), 
+        back_inserter(dest), [] (int n) { return n % 2; }
+    );
+
+    // 11 21 31 41 55
+    for_each(dest.begin(), dest.end(), [](int n) { cout << n << " "; });
+
+    return 0; 
+}
+```
+
+output:
+```
+```
+
+
+
+> 也可以用vector的迭代功能和erase，打印所有奇數(但erase會刪除到原先的矩陣)
 ```c++
 #include <algorithm>
 #include <iostream>
@@ -91,7 +160,7 @@ int main() {
     vector<int> number = {11, 12, 21, 30, 31, 41, 55, 66, 80, 98};
 
     for(vector<int>::iterator it = number.begin(); it != number.end(); it++){
-        auto p = find_if(number.begin(), number.end(), [] (int n) { return n % 2 == 0; });
+        auto p = find_if(number.begin(), number.end(), [] (int n) { return n % 2; });
         if(p != number.end()) {
             cout << *p << endl;
             number.erase(p);
@@ -103,5 +172,3 @@ int main() {
     return 0;
 }
 ```
-
-<hr>
