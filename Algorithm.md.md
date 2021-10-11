@@ -4,17 +4,22 @@
 * sort(vec.begin(), vec.end()): 
    > 對vector進行升序排列
 
+
 * reverse(vec.begin(), vec.end()): 
    > 對vector進行反轉
+
 
 * find(vec.begin(), vec.end(), search): 
    > 對vector進行查找，search可從終端輸入，可把find傳入迭代器裡面 
 
-* find_if(): 
+
+* find_if(vec.begin(), vec.end(), [] (int n) { return n % 2; } /*符合條件回傳*/): 
    > 對vector進行升序排列
 
-* copy_if(number.begin(), number.end(), 複製存放的第一個元素(如果存放陣列不夠大會報錯), [] (int n) { return n % 2; } ):
+
+* copy_if(vec.begin(), vec.end(), 存放複製的第一個元素(如果存放陣列不夠大會報錯), [] (int n) { return n % 2; } ):
    > 對vector進行升序排列
+
 
 * remove_if(): 
    > 對vector進行升序排列
