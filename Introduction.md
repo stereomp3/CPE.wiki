@@ -17,7 +17,7 @@ int main(void)
 }
 ```
 2. output:
-```
+```c++
 I love C++.
 You love C++, too.
 We all love C++.
@@ -28,7 +28,7 @@ We have 8 books.
 
 * cin 像是 scanf()，下面是範例: <br>
 1. intput:
-```
+```c++
 #include <iostream>
 #include <cstdlib>
 using namespace std;
@@ -50,7 +50,7 @@ int main(void)
 }
 ```
 2. output:
-```
+```c++
 Input frist integer: 1
 Input second integer: 2
 1+2=3
@@ -60,7 +60,7 @@ Input two integer: 3 4
 ```
 
 * 指標
-```
+```c++
 int *ptr, num = 20;
 ptr = &num
 
