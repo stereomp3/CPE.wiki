@@ -52,7 +52,7 @@ cout << n << endl;
    > 對vector進行複製，符合條件回傳陣列給vector，可把copy_if傳入迭代器裡或auto變數裡面 
 
 
-* remove_if(vec.begin(), vec.end(), 存放複製的第一個元素, lambda運算式): 
+* remove_if(vec.begin(), vec.end(), lambda運算式): 
    > remove_if 並不是真的把元素從原容器去除了，它只是將要去除的元素往後移，然後傳回這些元素的起點，如果這些元素你真的不要了，可以使用 vector 的 erase 方法
 
 
