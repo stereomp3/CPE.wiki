@@ -60,7 +60,7 @@ cout << n << endl;
    > 一級函式的語言中愛談的 map，在 C++ 中可以使用 tranform 來解決
 
 
-## demo01: 陣列排序、尋找陣列、反轉陣列
+## demo01: 陣列排序、尋找陣列、反轉陣列(sort、find、reverse)
 
 input:
 ```c++
@@ -109,7 +109,7 @@ output:
 
 <hr>
 
-## demo02: 尋找首個偶數
+## demo02: 尋找首個偶數(find_if)
 
 input:
 ```c++
@@ -142,7 +142,7 @@ output:
 
 <hr>
 
-## demo02: 尋找首個奇數 (類似python filter(函數, 可迭代對象)):
+## demo02: 複製、尋找元素 (copy_if)(類似python filter(函數, 可迭代對象)): 
 
 input:
 ```c++
@@ -219,3 +219,101 @@ int main() {
     return 0;
 }
 ```
+
+## demo03: 去除元素(remove_if)
+
+> 去除單個元素
+
+input:
+```c++
+#include <algorithm>
+#include <iostream> 
+#include <vector>
+#include <iterator>
+using namespace std; 
+
+int main() { 
+    vector<int> number = {11, 12, 21, 30, 31, 41, 55, 66, 80, 98};
+
+    auto removeStart = remove_if(
+        number.begin(), number.end(), 
+        [] (int n) { return n % 2; }
+    );
+
+    // 12 30 66 80 98
+    for_each(number.begin(), removeStart, [](int n) { cout << n << " "; });
+    cout << endl;
+
+    // 12 30 66 80 98 41 55 66 80 98
+    for_each(number.begin(), number.end(), [](int n) { cout << n << " "; });
+
+    return 0; 
+}
+```
+
+output:
+```c++
+12 30 66 80 98
+12 30 66 80 98 41 55 66 80 98
+```
+
+> 去除多個元素
+
+input:
+```c++
+#include <algorithm>
+#include <iostream> 
+#include <vector>
+#include <iterator>
+using namespace std; 
+
+int main() { 
+    vector<int> number = {11, 12, 21, 30, 31, 41, 55, 66, 80, 98};
+
+    auto removeStart = remove_if(
+        number.begin(), number.end(), 
+        [] (int n) { return n % 2; }
+    );
+    number.erase(removeStart, number.end());  // 利用erase拿掉所有元素
+
+    // 12 30 66 80 98
+    for_each(number.begin(), removeStart, [](int n) { cout << n << " "; });
+
+    return 0; 
+}
+
+output:
+```c++
+12 30 66 80 98
+```
+
+## demo04: 對每個元素進行操作(transform)
+
+```c++
+#include <algorithm>
+#include <iostream> 
+#include <vector>
+#include <iterator>
+using namespace std; 
+
+int main() { 
+    vector<int> number = {11, 12, 21, 30, 31, 41, 55, 66, 80, 98};
+    vector<int> dest;
+
+    transform(
+        number.begin(), number.end(), 
+        back_inserter(dest), [] (int n) { return n * 10; }  //把每個元素的值 * 10
+    );
+
+    // 110 120 210 300 310 410 550 660 800 980
+    for_each(dest.begin(), dest.end(), [](int n) { cout << n << " "; });
+
+    return 0; 
+}
+```
+
+output:
+```
+110 120 210 300 310 410 550 660 800 980
+```
+
