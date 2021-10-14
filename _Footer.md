@@ -1,4 +1,5 @@
 ## 參考網站
+[使用string](https://openhome.cc/Gossip/CppGossip/string2.html)
 [C/C++ - String 用法與心得完全攻略](https://mropengate.blogspot.com/2015/07/cc-string-stl.html)
 [C/C++ - Vector (STL) 用法與心得完全攻略](https://mropengate.blogspot.com/2015/07/cc-vector-stl.html) <br>
 [使用vector](https://openhome.cc/Gossip/CppGossip/vector1.html) <br>
