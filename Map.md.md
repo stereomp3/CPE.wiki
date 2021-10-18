@@ -26,6 +26,7 @@
 
    * 變量名.find(key) - var = map.find(key)，可以用 
      > var->first 找到key
+
      > var->second 找到value
 
 ```c++
