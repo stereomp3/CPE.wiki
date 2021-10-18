@@ -24,7 +24,9 @@
 
 ![map02](https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/map02.png)
 
-   * 變量名.find(key) - var = map.find(key)，可以用 var->first 找到key，var->second 找到value   //
+   * 變量名.find(key) - var = map.find(key)，可以用 
+     > var->first 找到key
+     > var->second 找到value
 
 ```c++
 iter = mapStudent.find("r123");
