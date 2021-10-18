@@ -70,3 +70,15 @@ int main(){
     return 0;
 }
 ```
+
+output:
+
+```
+r000 student_zero
+r123 student_first
+r456 student_second
+r456 student_second
+r123 student_first
+r000 student_zero
+Do not Find
+```
