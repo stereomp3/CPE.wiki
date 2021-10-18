@@ -46,7 +46,7 @@
 
 input:
 
-```
+```c++
 #include <iostream> 
 #include <string> 
 using namespace std; 
@@ -70,7 +70,7 @@ int main() {
 
 output:
 
-```
+```c++
 str1 是否為空：1
 str1 長度: 0
 str2 長度: 11
@@ -83,7 +83,7 @@ str2 與 str3 內容是否相同：1
 
 input01:
 
-```
+```c++
 #include <iostream> 
 #include <string> 
 using namespace std; 
@@ -101,7 +101,7 @@ int main() {
 
 input02:
 
-```
+```c++
 #include <iostream> 
 #include <string> 
 using namespace std; 
@@ -119,7 +119,7 @@ int main() {
 
 output:
 
-```
+```c++
 c
 a
 t
