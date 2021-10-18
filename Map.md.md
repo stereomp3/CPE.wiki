@@ -30,6 +30,8 @@
 
 ## demo01: Map 整體操作
 
+input:
+
 ```c++
 #include <iostream>
 #include <string>
