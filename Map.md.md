@@ -37,8 +37,22 @@ if(iter != mapStudent.end()) // find in map
 else
    cout<<"Do not Find"<<endl;
 ```
+
 4. 刪除
 
+
+```c++
+//迭代器刪除
+iter = mapStudent.find("r123");
+mapStudent.erase(iter);
+
+//用關鍵字刪除
+int n = mapStudent.erase("r123"); // 如果刪除了會返回1，否則返回0
+
+//用迭代器範圍刪除 : 把整個map清空
+mapStudent.erase(mapStudent.begin(), mapStudent.end());
+//等同於mapStudent.clear()
+```
 
 
 ## demo01: Map 整體操作
