@@ -2,7 +2,7 @@
 
 ![](https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/string.jpg)
 
-## string用法(跟[vector](/Vector.md)差不多)
+## string用法(跟[vector](Vector.md)差不多)
 
 1. 創建
    * string str1;                 // 內容為空字串
