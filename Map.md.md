@@ -24,16 +24,16 @@
 
 ![map02](https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/map02.png)
 
-   * 變量名.find(key) - var = map.find(key)，可以用 
-     > var->first 找到key
+   * 變量名.find(key):  var = map.find(key)
+     > 用 var->first 找到key
 
-     > var->second 找到value
+     > 用 var->second 找到value
 
 ```c++
 iter = mapStudent.find("r123");
 
-if(iter != mapStudent.end())
-       cout<<"Find, the value is"<<iter->second<<endl;
+if(iter != mapStudent.end()) // find in map
+       cout<<"Find, the value is"<<iter->second<<endl; // find value
 else
    cout<<"Do not Find"<<endl;
 ```
