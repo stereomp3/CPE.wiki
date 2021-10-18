@@ -24,16 +24,112 @@
    * str.at(i) - 存取索引值為 i 的元素的值，
    * str.front() - 回傳 string 第一個元素的值。
    * str.back() - 回傳 string 最尾元素的值。
-5.
+
+5. 取得長度
+   * str.empty() - 如果 vector 內部為空，則傳回 true 值。
+   * str.size() - 取得 vector 目前持有的元素個數。(也可以用str.length())
 
 6. 迭代
    * str.begin() - 回傳一個 iterator，它指向 vector 第一個元素。
    * str.end() - 回傳一個 iterator，它指向 vector 最尾端元素的下一個位置（請注意：它不是最末元素）。
    * str.rbegin() - 回傳一個反向 iterator，它指向 vector 最尾端元素的。
    * str.rend() - 回傳一個 iterator，它指向 vector 的第一個元素。 // r是使用在逆向迭代器
+
 ## string邏輯判斷
 
+   * 賦值 = : 將字串指定給另一個字串。
+   * 相等比較 == : 比較兩個字串的字元內容是否相同。
+   * 串接字串 + : 直接使用 + 運算子來串接字串。
+
+
+## demo01: 測試字串長度
+
+input:
+
+```
+#include <iostream> 
+#include <string> 
+using namespace std; 
+
+int main() { 
+    string str1; 
+    string str2 = "caterpillar"; 
+    string str3(str2); 
+
+    cout << "str1 是否為空：" << str1.empty() << endl;
+    cout << "str1 長度: " << str1.size() << endl;
+    cout << "str2 長度: " << str2.size() << endl;
+    cout << "str3 長度: " << str3.size() << endl;
+
+    cout << "str1 與 str2 內容是否相同：" << (str1 == str2) << endl;
+    cout << "str2 與 str3 內容是否相同：" << (str3 == str3) << endl;
+
+    return 0; 
+}
 ```
 
+output:
+
+```
+str1 是否為空：1
+str1 長度: 0
+str2 長度: 11
+str3 長度: 11
+str1 與 str2 內容是否相同：0
+str2 與 str3 內容是否相同：1
+```
+
+## demo02: 取得字串
+
+input01:
+
+```
+#include <iostream> 
+#include <string> 
+using namespace std; 
+
+int main() { 
+    string name = "caterpillar";
+
+    for(int i = 0; i < name.length(); i++) {
+        cout << name[i] << endl;
+    }
+
+    return 0; 
+}
+```
+
+input02:
+
+```
+#include <iostream> 
+#include <string> 
+using namespace std; 
+
+int main() { 
+    string name = "caterpillar";
+
+    for(int i = 0; i < name.length(); i++) {
+        cout << name[i] << endl;
+    }
+
+    return 0; 
+}
+```
+
+output:
+
+```
+c
+a
+t
+e
+r
+p
+i
+l
+l
+a
+r
 ```
 8-35
