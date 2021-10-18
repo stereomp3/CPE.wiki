@@ -24,6 +24,16 @@
 
 ![map02](https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/map02.png)
 
+   * 變量名.find(key) - var = map.find(key)，可以用 var->first 找到key，var->second 找到value   //
+
+```c++
+iter = mapStudent.find("r123");
+
+if(iter != mapStudent.end())
+       cout<<"Find, the value is"<<iter->second<<endl;
+else
+   cout<<"Do not Find"<<endl;
+```
 4. 刪除
 
 
@@ -54,13 +64,16 @@ int main(){
 
     //traversal
     for(iter = mapStudent.begin(); iter != mapStudent.end(); iter++)
+                //r000 student_zeror   123 student_firstr   456 student_second
                 cout<<iter->first<<" "<<iter->second<<endl;
+
     for(iter_r = mapStudent.rbegin(); iter_r != mapStudent.rend(); iter_r++)
+                //456 student_second   123 student_firstr   r000 student_zeror
                 cout<<iter_r->first<<" "<<iter_r->second<<endl;
 
     //find and erase the element
     iter = mapStudent.find("r123");
-    mapStudent.erase(iter);
+    mapStudent.erase(iter); // erase("r123", student_firstr)
 
     iter = mapStudent.find("r123");
 
@@ -75,7 +88,7 @@ int main(){
 
 output:
 
-```
+```c++
 r000 student_zero
 r123 student_first
 r456 student_second
