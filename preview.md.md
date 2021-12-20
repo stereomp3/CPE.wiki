@@ -39,7 +39,7 @@ main ()
 輸入：jkl jfksldfj jklsjfl 輸出：jkl jfksldfj jklsjfl
 */
 ```
-> `cin.getline(char, int)` 跟getline很像，不過他可以指定接收多少字元(int)
+> `cin.getline(char[] or str, int)` 跟getline很像，不過他可以指定接收多少字元(int)
 
 ### else
 > `unsign long long a` 可以取到很大的數!!!
