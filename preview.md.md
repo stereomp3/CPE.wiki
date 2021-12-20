@@ -30,8 +30,8 @@ int main()
 
 > 最大公因數速求法
 
-     ```
+      ```
 unsigned long long gcd(unsigned long long a, unsigned long long b) {
     return (b == 0) ? a : gcd(b, a % b);
 }
-     ```
+      ```
