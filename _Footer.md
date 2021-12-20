@@ -7,3 +7,4 @@
 [ping不見路: STL vector效率小記](http://pingyeh.blogspot.com/2011/09/stl-vector.html) <br>
 [C語言指標的初始化和賦值](https://www.itread01.com/content/1550261543.html) <br>
 [C++11 Lambda Expression 語法教學與範例](https://blog.gtwang.org/programming/lambda-expression-in-c11/)
+[cin.ignore()函数的用法](https://www.cnblogs.com/ranjiewen/p/5582601.html)
