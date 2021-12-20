@@ -17,13 +17,29 @@ int main()
 }
 /*
 輸入：bcdefgk 輸出：k
-
-輸入：bcagkld 輸出：gkld*/
+輸入：bcagkld 輸出：gkld
+*/
 ```
 
 ### `getline()`
+> 接收一個字串，可以接收空格並輸出，需包含 "#include<string>"
+```c++
+#include<iostream>
+#include<string>
+using namespace std;
+main ()
+{
+    string str;
+    getline(cin,str);
+    cout<<str<<endl;
+}
 
-
+/*
+輸入：jkljkljkl 輸出：jkljkljkl
+輸入：jkl jfksldfj jklsjfl 輸出：jkl jfksldfj jklsjfl
+*/
+```
+> `cin.getline(char, int)` 跟getline很像，不過他可以指定接收多少字元(int)
 
 ### else
 > `unsign long long a` 可以取到很大的數!!!
