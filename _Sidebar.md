@@ -6,3 +6,4 @@
 * [Map](Map.md)
 * [Pointer](Pointer.md)
 * [tool](tool)
+* [preview](preview.md)
