@@ -1,2 +1,18 @@
 ## CPE 2021-10-19
-> 字串處理
+> 字串處理: `cin.ignore(num, "str");`，輸入第num後或是偵測到字符"str"後才會存入
+```c++
+#include <iostream>
+using namespace std;
+int main()
+{
+    char array[8];
+    cin.ignore(6,'a');
+    cin.getline(array, 8);
+    cout << array << endl;
+    return 0;
+}
+/*
+輸入：bcdefgk 輸出：k
+
+輸入：bcagkld 輸出：gkld*/
+```
