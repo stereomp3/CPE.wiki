@@ -27,3 +27,9 @@ int main()
 
 ### else
 > `unsign long long a` 可以取到很大的數!!!
+> 最大公因數速求法
+     ```
+unsigned long long gcd(unsigned long long a, unsigned long long b) {
+    return (b == 0) ? a : gcd(b, a % b);
+}
+     ```
