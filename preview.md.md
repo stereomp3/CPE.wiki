@@ -1,5 +1,6 @@
 ## CPE 2021-10-19
 > 字串處理: `cin.ignore(num, "str");`，輸入第num後或是偵測到字符"str"後才會存入
+> 如果cin.ignore()不給參數，則默認參數為cin.ignore(1,EOF)
 ```c++
 #include <iostream>
 using namespace std;
