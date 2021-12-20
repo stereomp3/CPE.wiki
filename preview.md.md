@@ -1,4 +1,5 @@
 ## CPE 2021-10-19
+### `cin.ignore()`
 > 字串處理: `cin.ignore(num, "str");`，輸入第num後或是偵測到字符"str"後才會存入
 
 > 如果`cin.ignore()不給參數`，則默認參數為cin.ignore(1,EOF)
@@ -19,3 +20,10 @@ int main()
 
 輸入：bcagkld 輸出：gkld*/
 ```
+
+### `getline()`
+
+
+
+### else
+> `unsign long long a` 可以取到很大的數!!!
