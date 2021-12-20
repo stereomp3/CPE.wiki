@@ -21,7 +21,7 @@ int main()
 */
 ```
 
-### `getline()`
+### `getline(cin, str)`
 > 接收一個字串，可以接收空格並輸出，需包含 "#include<string>"
 ```c++
 #include<iostream>
