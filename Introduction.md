@@ -1,6 +1,6 @@
 # cout&cin
-* `cout << "content"`
-* `cin >> var`
+* `cout << "content"` ，把後面的內容放入 cout(呈現在螢幕上)
+* `cin >> var` ，從終端取到值後，放入var
 * cout 像是 printf()，下面是範例: <br>
 1. input:
 ```c++
