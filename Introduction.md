@@ -1,5 +1,6 @@
 # cout&cin
-
+* `cout << "content"`
+* `cin >> var`
 * cout 像是 printf()，下面是範例: <br>
 1. input:
 ```c++
