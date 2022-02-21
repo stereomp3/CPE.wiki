@@ -1,6 +1,7 @@
 # cout&cin
 * `cout << "content"` ，把後面的內容放入 cout(呈現在螢幕上)
 * `cin >> var` ，從終端取到值後，放入var
+* 程式跑不夠快，可以用map，速度會提升(尤其是在for迴圈多的時候)
 * cout 像是 printf()，下面是範例: <br>
 1. input:
 ```c++
