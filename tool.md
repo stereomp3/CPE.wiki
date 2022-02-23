@@ -27,6 +27,7 @@ cout << n << endl;
 
 * 字符強制轉換型態:`(int)a`在誇號選擇要轉換的型態，char轉int會直接轉ascll
 * 字串轉int(適用於char): `int num = '5' - '0'`， 這個答案會是 5
+* 如果是兩個字符連在一起，轉成int，會把兩個轉成8bytes的2進位合併後，轉十進位
 * while的好用功能:
 ```c++
 while(cin >> 變數)
