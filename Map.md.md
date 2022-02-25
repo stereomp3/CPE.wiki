@@ -4,6 +4,8 @@
 
 > **map 就像是 python 裡面的字典一樣，有key和value，key無法修改，只可以改value**
 
+> 通常要資料排序會用map，但如果是查找東西就會用unordered_map
+
 ## map特色
 * map 內部資料結構為一顆紅黑樹 (red-black tree)，因此：
    * 內部是有排序的資料。
