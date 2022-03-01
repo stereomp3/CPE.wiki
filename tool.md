@@ -43,3 +43,6 @@ while(cin >> n, n)
 
 * `i=func();`呼叫func()函數，並將回傳值給i存放 
 * `sizeof(array)` 可以表示矩陣數目，這個也可以判斷變數在記憶體裡面的大小(byte)
+* `#include<string>`
+    * `stoi()`: string 轉 int
+    * `stoll()`: string 轉 long long int
