@@ -10,9 +10,11 @@
 
       ```c
       bool compare(int a, int b) {
-  return a > b;
-}
-sort(arr, arr + 6, compare);
+          return a > b;
+      }
+      // ....
+      sort(vec.begin(), vec.end(), compare);
+
       ```
 
 
