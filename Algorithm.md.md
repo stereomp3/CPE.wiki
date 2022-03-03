@@ -5,6 +5,7 @@
 ## algorithm 常用功能
 * sort(vec.begin(), vec.end()): 
    > 對vector進行升序排列
+   > 後面可以再加上判斷條件，是使用function回傳布林值 `sort(vec.begin(), vec.end())`
 
 
 * reverse(vec.begin(), vec.end()): 
