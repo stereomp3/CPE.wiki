@@ -44,7 +44,7 @@ main ()
 ### else
 > `unsign long long a` 可以取到很大的數!!!
 
-> 最大公因數(GCD)速求法
+#### 最大公因數(GCD)速求法
 ```c++
 unsigned long long gcd(unsigned long long a, unsigned long long b) {
     return (b == 0) ? a : gcd(b, a % b);
@@ -52,7 +52,7 @@ unsigned long long gcd(unsigned long long a, unsigned long long b) {
 ```
 > 最小公倍數: 兩數除以兩數的GCD
 
-> 字符轉小寫
+#### 字符轉小寫
 ```c++
 #include <iostream>
 #include <string>
@@ -69,3 +69,14 @@ int main() {
     return 0;
 }
 ```
+
+#### prime
+```c
+bool IsPrime(int n){
+    if(n < 2) return false;  // return 0
+
+    for(int i = 2; i < n; ++i){
+        if(n%i == 0) return false;     
+    }
+    return true
+}
