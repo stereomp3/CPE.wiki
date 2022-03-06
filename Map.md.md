@@ -44,6 +44,16 @@ else
    cout<<"Do not Find"<<endl;
 ```
 
+```c++
+for (auto it = mp.begin(); it != mp.end(); ++it){
+    cout << it->first << " => " << it->second << '\n';
+}
+ 
+for (auto it = mp.begin(); it != mp.end(); ++it){
+    cout << (*it).first << " => " << (*it).second << '\n';
+}
+```
+
 4. 刪除
 
 
