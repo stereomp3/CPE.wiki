@@ -2,9 +2,9 @@
 
 ![map01](https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/map01.png)
 
+> map usage: https://yuihuang.com/cpp-stl-map/
 
-> unordermap: https://yuihuang.com/cpp-stl-map/
-> `#include <unordered_map>`
+> unordermap: `#include <unordered_map>`
 
 > **map 就像是 python 裡面的字典一樣，有key和value，key無法修改，只可以改value**
 
