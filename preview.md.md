@@ -80,6 +80,8 @@ bool IsPrime(int n){
     }
     return true
 }
+```
+
 
 #### ASCII
 * 空白鍵: 32
