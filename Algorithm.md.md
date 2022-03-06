@@ -49,7 +49,7 @@ sort(vec.begin(), vec.end(), compare);
 
 input:
 ```c++
-#include <algorithm> // sort、 find
+#include <algorithm> // sort、 find、reverse
 #include <iostream> 
 #include <vector>
 using namespace std; 
