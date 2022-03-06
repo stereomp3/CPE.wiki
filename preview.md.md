@@ -89,3 +89,5 @@ bool IsPrime(int n){
 * 空白鍵: 32
 * a: 65
 * A: 97
+
+* 迭代取值用 *it
