@@ -72,23 +72,4 @@ ptr = &num
    * 指標變數不論他只向的變數型態為何，都站4 bytes
 
 
-#### GCD
-```c
-int GCD(int a,int b)  // a 比較大
-{
-    if(a%b==0) return b;
-    else return GCD(b, a%b);
-}
-```
-
-#### prime
-```c
-bool IsPrime(int n){
-    if(n < 2) return false;  // return 0
-
-    for(int i = 2; i < n; ++i){
-        if(n%i == 0) return false;     
-    }
-    return true
-}
 ```
