@@ -2,6 +2,9 @@
 
 ![map01](https://github.com/stereomp3/note/blob/main/picture/c%2B%2B/map01.png)
 
+
+> unordermap: https://yuihuang.com/cpp-stl-map/
+
 > **map 就像是 python 裡面的字典一樣，有key和value，key無法修改，只可以改value**
 
 > 通常要資料排序會用map，但如果是查找東西就會用unordered_map
