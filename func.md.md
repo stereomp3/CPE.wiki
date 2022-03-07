@@ -15,3 +15,5 @@
 > container.front() // 回傳第一個元素的值
 
 > container.back() // 回傳最後一個元素的值
+
+> container.erase()  // 可以填入(位置)，或是(begin(),end())
