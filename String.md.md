@@ -133,6 +133,20 @@ a
 r
 ```
 
+#### string.find()
+> 會回傳找到的位置
+
+```c++
+#include<iostream>
+#include<string>
+
+int main(){
+    string a = "asdfghjkl;'";
+    int num = a.find('a');  // num == 0
+    int num02 = a.find('z')  // 沒找到 num02 == -1
+}
+```
+
 > 如果 `string name = "中文";` 要在前面加上u8，才可以讀入 --> `string name = u8"中文"`
 
 > 如果`string str`想要print出來，需要告知第一個位置`str.c_str()` // 或是用`&str[0]`
