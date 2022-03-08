@@ -113,3 +113,4 @@ bool IsPrime(int n){
 * 迭代取值用 *it
 
 * 二階陣列初始化: `int a[10][10] = {0}` ， 如果是char的話，預設好像就是0
+* cout 要控制位數可以用: `cout << fixed <<  setprecision(4) << float`， 需要 `include <iomanip>`
