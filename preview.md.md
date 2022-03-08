@@ -43,6 +43,23 @@ main ()
 ```
 > `cin.getline(char[] or str, int)` 跟getline很像，不過他可以指定接收多少字元(int)
 
+#### `cin.get()`
+> 這個可以判斷換行，好用 
+
+```c++
+#include <iostream>
+using namespace std;
+int main(){
+	char c, in;
+	while(cin >> in){
+		c = cin.get(); // 可以讀取一個字元，這裡是讀取空白和換行
+		if(c == 10){  // 判斷是不是換行
+			//...
+		}	
+	}
+}
+```
+
 ### else
 > `unsign long long a` 可以取到很大的數!!!
 
