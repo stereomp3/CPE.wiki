@@ -130,3 +130,5 @@ r123 student_first
 r000 student_zero
 Do not Find
 ```
+
+* `mp.count(key);` : 檢查 key 是否存在 map 中
