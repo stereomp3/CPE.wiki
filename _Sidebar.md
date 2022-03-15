@@ -4,7 +4,7 @@
 * [String](String.md)
 * [Algorithm](Algorithm.md)
 * [Map](Map.md)
-* [set stack queue](set stack queue.md)
+* [SetStackQueue](SetStackQueue.md)
 * [Pointer](Pointer.md)
 * [tool](tool)
 * [preview](preview.md)
