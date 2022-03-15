@@ -114,3 +114,4 @@ bool IsPrime(int n){
 
 * 二階陣列初始化: `int a[10][10] = {0}` ， 如果是char的話，預設好像就是0
 * cout 要控制位數可以用: `cout << fixed <<  setprecision(4) << float`， 需要 `include <iomanip>`
+* 費式數列: https://www.csie.ntu.edu.tw/~b98902112/cpp_and_algo/cpp02/fibonacci.html
