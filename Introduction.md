@@ -65,7 +65,7 @@ Input two integer: 3 4
 #### math.h
 
 * 使用次方: `pow(a, n)`
-* 使用圓周率: `pi`
+* 使用圓周率: `M_PI`
 * 使用cos、sin: `cos(i), sin(i)`， 1<=i<=1
 
 * 指標
