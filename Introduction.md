@@ -66,7 +66,7 @@ Input two integer: 3 4
 
 * 使用次方: `pow(a, n)`
 * 使用圓周率: `M_PI`
-* 使用cos、sin: `cos(i), sin(i)`， 1<=i<=1
+* 使用cos、sin: `cos(i * M_PI / 180), sin(i * M_PI / 180)`， i是度數
 
 * 指標
 ```c++
