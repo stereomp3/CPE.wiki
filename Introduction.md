@@ -62,6 +62,12 @@ Input two integer: 3 4
 請按任意鍵繼續 . . .
 ```
 
+#### math.h
+
+* 使用次方: `pow(a, n)`
+* 使用圓周率: `pi`
+* 使用cos、sin: `cos(i), sin(i)`， 1<=i<=1
+
 * 指標
 ```c++
 int *ptr, num = 20;
