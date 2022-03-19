@@ -132,7 +132,7 @@ Do not Find
 ```
 
 ### map sort
-```c
+```c++
 #include <iostream>
 #include <map>
 #include <vector>
