@@ -131,4 +131,39 @@ r000 student_zero
 Do not Find
 ```
 
+### map sort
+```
+#include <iostream>
+#include <map>
+#include <vector>
+
+using namespace std;
+int main(){
+    map<string, string> veggy_map = {{"1", "Yam",},
+                                     {"2", "Pumpkin",},
+                                     {"3", "Ginger",},
+                                     {"4", "Melon",},
+                                     {"5", "Beetroot",},
+                                     {"6", "Spinach",}};
+
+    cout << "Unsorted - " << endl;
+    for (const auto & [key, value] : veggy_map) {  // const 會比較快也會比較安全
+        cout << key << " : " << value << endl;
+    }
+
+    vector<pair<string, string> > arr;
+    for (const auto &item : veggy_map) {
+        arr.emplace_back(item);  // 也可以用push_back()
+    }
+
+    sort(arr.begin(), arr.end(),[] (const auto &x, const auto &y) {return x.second < y.second;});
+
+    cout << "Sorted - " << endl;
+    for (const auto & [key, value] : arr) {
+        cout << key << " : " << value << endl;
+    }
+}
+```
+
+
 * `mp.count(key);` : 檢查 key 是否存在 map 中
