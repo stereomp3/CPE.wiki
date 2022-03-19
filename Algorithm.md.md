@@ -14,6 +14,12 @@ bool compare(int a, int b) {
 // ....
 sort(vec.begin(), vec.end(), compare);
 
+///////////////////////////////
+compare裡面不可以用auto類型，需要傳入正確型態
+bool compare(const pair< int, int > &x, const pair< int, int > &y){
+	return x.second > y.second;
+}
+
 ```
 
 
