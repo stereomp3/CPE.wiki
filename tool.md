@@ -40,6 +40,11 @@ while(cin >> n, n)
 {
     n為0時跳出迴圈
 }
+///////////////////////////////////
+while((ch=cin.get())!=EOF)  // get all char and output
+{
+    cout<<(char)ch;
+}
 ```
 
 * `i=func();`呼叫func()函數，並將回傳值給i存放 
