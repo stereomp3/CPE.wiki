@@ -89,7 +89,7 @@
 
 
 ## bfs、dfs
-> https://blog.csdn.net/weixin_30339457/article/details/97516243?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_title~default-0.queryctrv4&spm=1001.2101.3001.4242.1&utm_relevant_index=3
+> [程式碼](https://blog.csdn.net/weixin_30339457/article/details/97516243?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_title~default-0.queryctrv4&spm=1001.2101.3001.4242.1&utm_relevant_index=3)、[思想](https://www.w3help.cc/a/202107/353154.html)
 
 
 > 參考網址: [set](https://yuihuang.com/cpp-stl-set/) 、 [std-set](https://shengyu7697.github.io/std-set/) 、 [stack](https://yuihuang.com/cpp-stl-stack/)、 [queue](https://yuihuang.com/cpp-stl-queue/) 、 [priority_queue](https://yuihuang.com/cpp-stl-priority-queue/)
