@@ -19,3 +19,18 @@
 > container.erase()  // 可以填入(index)，或是(begin(),end())
 
 > container.empty()  // 如果容器為空，就傳回true
+
+#### 容器迭代
+```
+for(auto it:container){
+    cout << it << endl;
+}
+
+///////////////////////////////////
+
+for(auto it = container.begin(); it != container.end(); it++){
+    cout << it << endl;
+}
+
+////////////////////////////////////
+```
