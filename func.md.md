@@ -21,7 +21,7 @@
 > container.empty()  // 如果容器為空，就傳回true
 
 #### 容器迭代
-```
+```c++
 for(auto it:container){
     cout << it << endl;
 }
