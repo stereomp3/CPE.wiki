@@ -17,3 +17,5 @@
 > container.back() // 回傳最後一個元素的值
 
 > container.erase()  // 可以填入(index)，或是(begin(),end())
+
+> container.empty()  // 如果容器為空，就傳回true
