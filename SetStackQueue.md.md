@@ -33,10 +33,19 @@
    * `變量名.count(變數);  // 變數是否存在set裡面`
 
 
-> **stack 和 queue都沒有支援隨機存取，所以沒有begin()和end()，也不能使用iterator做迭代**
+
 
 ## Stack
+
+
+#### stack特色
+
+* **stack 和 queue都沒有支援隨機存取，所以沒有begin()和end()，也不能使用iterator做迭代**
+* 只能操作頭, 不能取得中間或底下的值(根據LIFO特性)
+
+#### stack用法
 > `include <stack>`
+
 1. 創建
 
    * `stack <int> mystack;`
@@ -50,21 +59,34 @@
 3. 獲取
 
    * `stack.top()  // 取得最上層元素` 
+
 
 ## Queue
+
+
+#### queue特色
+
+* 能快速的把頭的值拿掉
+* 只能操作頭跟尾, 不能取得中間的值(根據FIFO特性)
+
+
+#### queue用法
 > `include <queue>`
+
 1. 創建
 
-   * `stack <int> mystack;`
+   * `queue <int> myqueue;`
 
 2. 添加或或刪除
 
-   * `mystack.push(var)`
-   * `mystack.pop();  // 移除最上層元素`
-   * `myStack1.swap(myStack2) // 兩個堆疊內容互換` : 這個可以用在清空stack，創立一個空stack，需要清空就交換
+   * `myqueue.push(var)`
+   * `myqueue.pop();  // 移除最上層元素`
+   * `myqueue1.swap(myqueue) // 兩個queue內容互換` : 這個可以用在清空queue，創立一個空queue，需要清空就交換
 
 3. 獲取
 
-   * `stack.top()  // 取得最上層元素` 
+   * `myqueue.front()()  // 取得最前面的元素(最下面)` 
+
+
 
 > 參考網址: [set](https://yuihuang.com/cpp-stl-set/) 、 [std-set](https://shengyu7697.github.io/std-set/) 、 [stack](https://yuihuang.com/cpp-stl-stack/)、 [queue](https://yuihuang.com/cpp-stl-queue/) 、 [priority_queue](https://yuihuang.com/cpp-stl-priority-queue/)
