@@ -12,7 +12,7 @@
 
 
 #### set用法
-
+> `#include <set>`
 1. 創建
 
    * `set <類型> 變量名;`
@@ -23,9 +23,9 @@
 
 2. 添加或或刪除
 
-   * `變量名.insert(變數)`
-   * `變量名.erase(變數); // 可傳入值或iterator`
-   * `變量名.clear();  // 清空set`
+   * `myset.insert(var)`
+   * `myset.erase(var); // 可傳入值或iterator`
+   * `myset.clear();  // 清空set`
 
 3. 獲取
 
@@ -33,11 +33,38 @@
    * `變量名.count(變數);  // 變數是否存在set裡面`
 
 
-## Stack
+> **stack 和 queue都沒有支援隨機存取，所以沒有begin()和end()，也不能使用iterator做迭代**
 
+## Stack
+> `include <stack>`
+1. 創建
+
+   * `stack <int> mystack;`
+
+2. 添加或或刪除
+
+   * `mystack.push(var)`
+   * `mystack.pop();  // 移除最上層元素`
+   * `myStack1.swap(myStack2) // 兩個堆疊內容互換` : 這個可以用在清空stack，創立一個空stack，需要清空就交換
+
+3. 獲取
+
+   * `stack.top()  // 取得最上層元素` 
 
 ## Queue
+> `include <queue>`
+1. 創建
 
+   * `stack <int> mystack;`
 
+2. 添加或或刪除
+
+   * `mystack.push(var)`
+   * `mystack.pop();  // 移除最上層元素`
+   * `myStack1.swap(myStack2) // 兩個堆疊內容互換` : 這個可以用在清空stack，創立一個空stack，需要清空就交換
+
+3. 獲取
+
+   * `stack.top()  // 取得最上層元素` 
 
 > 參考網址: [set](https://yuihuang.com/cpp-stl-set/) 、 [std-set](https://shengyu7697.github.io/std-set/) 、 [stack](https://yuihuang.com/cpp-stl-stack/)、 [queue](https://yuihuang.com/cpp-stl-queue/) 、 [priority_queue](https://yuihuang.com/cpp-stl-priority-queue/)
