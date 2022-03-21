@@ -42,6 +42,7 @@
 
 * **stack 和 queue都沒有支援隨機存取，所以沒有begin()和end()，也不能使用iterator做迭代**
 * 只能操作頭, 不能取得中間或底下的值(根據LIFO特性)
+* 在while迴圈裡面再度創立會讓資料全部清空
 
 #### stack用法
 > `include <stack>`
