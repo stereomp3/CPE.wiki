@@ -1,9 +1,6 @@
 ## Set
-> https://yuihuang.com/cpp-stl-set/
+> 參考網址: https://yuihuang.com/cpp-stl-set/ 、 https://shengyu7697.github.io/std-set/
 
-> https://www.itread01.com/content/1546682975.html
-
-> https://shengyu7697.github.io/std-set/
 
 #### set特色
 
@@ -39,9 +36,7 @@
 
 
 ## Stack
-> https://yuihuang.com/cpp-stl-stack/
+> 參考網址: https://yuihuang.com/cpp-stl-stack/
 
 ## Queue
-> https://yuihuang.com/cpp-stl-queue/
-
-> priority_queue: https://yuihuang.com/cpp-stl-priority-queue/
+> 參考網址: https://yuihuang.com/cpp-stl-queue/ 、 priority_queue: https://yuihuang.com/cpp-stl-priority-queue/
