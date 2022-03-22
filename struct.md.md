@@ -30,3 +30,41 @@ int main() {
     cout << "my_cell.character = " << my_cell.character;
 }
 ```
+
+
+> 使用struct裡面的operator改變運算符號
+```c++
+struct Pos{
+ Pos(int x,int y):x(x),y(y){}
+ 
+ Pos operator + (Pos a){return Pos(a.x + x,a.y+y);}
+ int x;
+ int y;
+}
+Pos a,b;
+Pos c =a+b;
+```
+
+> priority queue
+```c++
+struct node {
+    int x, y;
+    int sq;
+     
+    node(int _x = 0, int _y = 0) {
+        x = _x;
+        y = _y;
+        sq = _x * _x + _y * _y;
+    }
+}; 
+ 
+struct cmp {
+    bool operator()(node a, node b) {
+        return a.x < b.x;
+    }
+};
+ 
+int main(){
+    priority_queue <node, vector<node>, cmp> pq;
+}
+```
