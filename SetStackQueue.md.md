@@ -106,5 +106,10 @@ while(q.empty()){
 
 ```
 
+## priority_queue
+
+> 參考網站: https://yuihuang.com/dijkstra-algorithm/
+
+
 
 > 參考網址: [set](https://yuihuang.com/cpp-stl-set/) 、 [std-set](https://shengyu7697.github.io/std-set/) 、 [stack](https://yuihuang.com/cpp-stl-stack/)、 [queue](https://yuihuang.com/cpp-stl-queue/) 、 [priority_queue](https://yuihuang.com/cpp-stl-priority-queue/)
