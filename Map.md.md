@@ -161,4 +161,4 @@ int main(){
 ```
 
 
-* `mp.count(key);` : 檢查 key 是否存在 map 中
+* `mp.count(key);` : 檢查 key 是否存在 map 中，如果有 return 1，反之 return 0
