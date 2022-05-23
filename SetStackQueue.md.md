@@ -106,10 +106,195 @@ while(!q.empty()){
 }
 
 ```
+
+```c++
+/*
+    參考網站: https://mycollegenotebook.medium.com/%E6%BC%94%E7%AE%97%E6%B3%95-%E5%8B%95%E6%85%8B%E8%A6%8F%E5%8A%83-dp-2-86d9a740791
+*/
+#include<iostream>
+#include<vector>
+#include<queue>
+
+using namespace std;
+
+#define MAX 100
+
+void add_edge(vector<int> vec[],int v1, int v2)
+{
+	vec[v1].push_back(v2);
+}
+
+//BFS搜尋方法
+void BFS(vector<int> vec[], int start, int target)
+{
+	queue<int> q;
+
+	//專門判斷有沒有找到target的變數
+	bool flag = false;
+
+	//一開始先push start這個node進來
+	q.push(start);
+
+	//進入主要運作區
+	while(!q.empty())
+	{
+		//先pop出來，並檢查是否和target相同
+		int node = q.front();
+		q.pop();
+        cout << "node: " << node << endl;
+		if(node == target)
+		{
+			flag =true;
+			cout << "find: " << target << endl;
+			break;
+		}
+
+		for(auto it : vec[node])
+		{
+            q.push(it);
+            cout << "current position: " << node << "\t";
+            cout << "push: " << it << endl;
+		}
+
+	}
+	if(!flag)
+		cout << "can't find：" << target << endl;
+
+}
+
+
+int main()
+{
+    //存圖的工具
+    vector<int> vec[MAX];
+	//建立圖
+	add_edge(vec, 1, 2);
+	add_edge(vec, 1, 3);
+	add_edge(vec, 2, 4);
+	add_edge(vec, 2, 5);
+	add_edge(vec, 3, 6);
+	add_edge(vec, 3, 7);
+	add_edge(vec, 4, 8);
+	add_edge(vec, 4, 9);
+
+	BFS(vec, 1, 6);
+
+	return 0;
+}
+
+```
+
+```sh
+node: 1
+current position: 1     push: 2
+current position: 1     push: 3
+node: 2
+current position: 2     push: 4
+current position: 2     push: 5
+node: 3
+current position: 3     push: 6
+current position: 3     push: 7
+node: 4
+current position: 4     push: 8
+current position: 4     push: 9
+node: 5
+node: 6
+find: 6
+```
+
 ## dfs
 > [詳細說明01](https://mycollegenotebook.medium.com/%E5%9C%96%E7%9A%84%E8%B5%B0%E8%A8%AA-bfs-dfs-1-8a635ea89013)[詳細說明02](https://alrightchiu.github.io/SecondRound/graph-breadth-first-searchbfsguang-du-you-xian-sou-xun.html)
 
+```c++
+/*
+    參考網站: https://mycollegenotebook.medium.com/%E5%9C%96%E7%9A%84%E8%B5%B0%E8%A8%AA-bfs-dfs-1-8a635ea89013
+*/
+#include<iostream>
+#include<vector>
+#include <stack>
+using namespace std;
+#define MAX 100 //最大100
 
+
+//因為是有方向性的圖，所以只有單邊的關係
+void add_edge(vector<int> vec[], int u, int v)
+{
+	vec[u].push_back(v);
+}
+
+// 深度優先搜尋法
+void DFS(vector<int> vec[], int start, int target)
+{
+	stack<int> s;
+	int flag = 0; // 記錄有沒有「子節點」，沒有的話就印出「沒有找到」
+
+	//從start開始，所以要先push進去
+	s.push(start);
+
+	while(!s.empty())
+	{
+		int node = s.top();
+		s.pop();  //先pop，然後檢查是否跟目標相同
+        cout << "node: " << node << endl;
+		//檢查是不是跟目標相同
+		if(node == target)
+		{
+			flag = 1;
+			cout << "find: " << target << endl;
+			break;
+		}
+		// 把周圍的node push到stack裡面
+		for(auto it : vec[node])
+		{
+			s.push(it);
+			cout << "current position: " << node << "\t";
+			cout << "push: " << it << endl;
+		}
+	}
+	if(flag == 0)
+		cout << "can't find：" << target << endl;
+
+}
+
+int main()
+{
+    //用vector來存，點跟點之間的關係
+    vector<int> vec[MAX];
+	//建立圖
+	add_edge(vec, 1, 3);
+	add_edge(vec, 1, 2);
+	add_edge(vec, 2, 5);
+	add_edge(vec, 2, 4);
+	add_edge(vec, 3, 7);
+	add_edge(vec, 3, 6);
+    add_edge(vec, 4, 9);
+	add_edge(vec, 4, 8);
+
+	DFS(vec, 1, 6);
+
+	return 0;
+}
+```
+
+```sh
+node: 1
+current position: 1     push: 3
+current position: 1     push: 2
+node: 2
+current position: 2     push: 5
+current position: 2     push: 4
+node: 4
+current position: 4     push: 9
+current position: 4     push: 8
+node: 8
+node: 9
+node: 5
+node: 3
+current position: 3     push: 7
+current position: 3     push: 6
+node: 6
+find: 6
+```
 ## priority_queue
 
 > 參考網站: 
