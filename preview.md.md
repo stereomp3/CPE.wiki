@@ -24,7 +24,7 @@ int main()
 ### `getline(cin, str)`
 > https://vimsky.com/zh-tw/examples/usage/getline-string-c.html
 
-> 接收一個字串，可以接收空格並輸出，需包含 "#include<string>"
+> 接收一個字串，可以接收空格並輸出，需包含 `#include<string>`
 ```c++
 #include<iostream>
 #include<string>
