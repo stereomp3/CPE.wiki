@@ -89,8 +89,8 @@
    * `myqueue.front()()  // 取得最前面的元素(最下面)` 
 
 
-## bfs、dfs
-> [詳細說明01](https://mycollegenotebook.medium.com/%E5%9C%96%E7%9A%84%E8%B5%B0%E8%A8%AA-bfs-dfs-1-8a635ea89013)[詳細說明02](https://alrightchiu.github.io/SecondRound/graph-breadth-first-searchbfsguang-du-you-xian-sou-xun.html)、[程式碼](https://blog.csdn.net/weixin_30339457/article/details/97516243?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_title~default-0.queryctrv4&spm=1001.2101.3001.4242.1&utm_relevant_index=3)、[思想](https://www.w3help.cc/a/202107/353154.html)、[樹的搜尋01](https://shubo.io/iterative-binary-tree-traversal/)、[樹的搜尋02](https://www.geeksforgeeks.org/tree-traversals-inorder-preorder-and-postorder/)
+## bfs
+> [詳細說明](https://mycollegenotebook.medium.com/%E5%9C%96%E7%9A%84%E8%B5%B0%E8%A8%AA-bfs-dfs-2-a5dd4b7bd701)、[程式碼](https://blog.csdn.net/weixin_30339457/article/details/97516243?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_title~default-0.queryctrv4&spm=1001.2101.3001.4242.1&utm_relevant_index=3)、[思想](https://www.w3help.cc/a/202107/353154.html)、[樹的搜尋01](https://shubo.io/iterative-binary-tree-traversal/)、[樹的搜尋02](https://www.geeksforgeeks.org/tree-traversals-inorder-preorder-and-postorder/)
 
 > 重要處理步驟，求出最小路徑(bfs)
 
@@ -106,6 +106,9 @@ while(!q.empty()){
 }
 
 ```
+## dfs
+> [詳細說明01](https://mycollegenotebook.medium.com/%E5%9C%96%E7%9A%84%E8%B5%B0%E8%A8%AA-bfs-dfs-1-8a635ea89013)[詳細說明02](https://alrightchiu.github.io/SecondRound/graph-breadth-first-searchbfsguang-du-you-xian-sou-xun.html)
+
 
 ## priority_queue
 
