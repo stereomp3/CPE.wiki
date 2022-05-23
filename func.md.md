@@ -33,4 +33,8 @@ for(auto it = container.begin(); it != container.end(); it++){
 }
 
 ////////////////////////////////////
+
+for(vector<int>::iterator it = number.begin(); it != number.end(); it++) {
+        cout << *it << endl;
+}
 ```
