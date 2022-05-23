@@ -96,7 +96,7 @@
 
 ```c++
 int step = 0;
-while(q.empty()){
+while(!q.empty()){
     int s = q.size();  // 拿到目前size()，也就是下面有多少個節點要作搜尋
     step += 1;
     while(s--){
