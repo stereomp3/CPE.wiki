@@ -370,5 +370,56 @@ int main()
 }
 ```
 
+另一個寫法，根據下面的圖片做最小路徑分析
+
+![image](https://user-images.githubusercontent.com/79676439/171440581-f6c88811-58d5-4e35-b882-5a0f50d516bc.png)
+
+```c++
+#include <iostream>
+#include <queue>
+#include <vector>
+using namespace std;
+
+#define P pair<long long, int>  // <下一個點的距離，下一個點的編號>
+#define F first
+#define S second
+int main(){
+    int Start = 0, End = 5;
+    priority_queue<P, vector<P>, greater<P> > pq;
+    vector < pair<long long, int> > Graph[9]; // 圖形
+    Graph[0].push_back({1, 3}); // 點0 到 點1 的距離為 3
+    Graph[0].push_back({2, 5}); // 點0 到 點2 的距離為 5
+    Graph[1].push_back({2, 2}); // 點1 到 點2 的距離為 2
+    Graph[1].push_back({3, 9});
+    Graph[1].push_back({4, 11});
+    Graph[2].push_back({1, 2});
+    Graph[2].push_back({3, 6});
+    Graph[3].push_back({4, 2});
+    Graph[3].push_back({5, 8});
+    Graph[4].push_back({3, 2});
+    Graph[4].push_back({5, 5});
+
+
+    long long dist[6]; // 起點到各點的距離 0 ~ 5
+    for(int i = 0; i < 6; i++) dist[i] = 9999;
+    dist[Start] = 0;  // 從起點0開始計算，終點是5
+    pq.push({0, 0}); // 第一個點開始
+    while (!pq.empty()){
+        P p = pq.top();
+        pq.pop();
+        if (dist[p.S] < p.F) continue;
+        for (auto nxt: Graph[p.S]){
+            if (dist[nxt.F] > dist[p.S] + nxt.S){
+                dist[nxt.F] = dist[p.S] + nxt.S; // 存取最近的位置
+                pq.push({dist[nxt.F], nxt.F});
+            }
+        }
+        cout << p.S << ": "<< dist[p.S] << endl;
+    }
+    cout << dist[End] << endl;
+}
+```
+
+
 ## 參考網址
 > 參考網址: [set](https://yuihuang.com/cpp-stl-set/) 、 [std-set](https://shengyu7697.github.io/std-set/) 、 [stack](https://yuihuang.com/cpp-stl-stack/)、 [queue](https://yuihuang.com/cpp-stl-queue/) 、 [priority_queue](https://yuihuang.com/cpp-stl-priority-queue/)
