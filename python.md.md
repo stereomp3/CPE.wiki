@@ -1,0 +1,23 @@
+# python
+
+```python
+from operator import itemgetter, attrgetter
+
+scores = [
+    ('Jane', 'B', 12),
+    ('John', 'A', 15),
+    ('Dave', 'B', 11)]
+
+# 依照第三個數字元素排序
+print(sorted(scores, key = itemgetter(2)))
+
+# 以第二個元素排序，若相同則以第三個元素排序
+print(sorted(scores, key = itemgetter(1, 2)))
+```
+
+```python
+f = 0.00001
+# 取三位浮點數
+print("{:.3f}".format(f))
+```
+
