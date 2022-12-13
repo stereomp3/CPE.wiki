@@ -11,3 +11,4 @@
 * [容器通用函式](func.md)
 * [struct](struct.md)
 * [dp](dp.md)
+* [python](python.md)
