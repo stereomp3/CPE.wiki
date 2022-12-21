@@ -19,5 +19,6 @@ print(sorted(scores, key = itemgetter(1, 2)))
 f = 0.00001
 # 取三位浮點數
 print("{:.3f}".format(f))
+print(round(f,3))
 ```
 
