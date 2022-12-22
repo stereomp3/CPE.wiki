@@ -13,6 +13,9 @@ print(sorted(scores, key = itemgetter(2)))
 
 # 以第二個元素排序，若相同則以第三個元素排序
 print(sorted(scores, key = itemgetter(1, 2)))
+
+# 依照第三個數字元素排序
+scores.sort(key=lambda x:x[2])
 ```
 
 ```python
