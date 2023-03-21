@@ -16,6 +16,11 @@ print(sorted(scores, key = itemgetter(1, 2)))
 
 # 依照第三個數字元素排序
 scores.sort(key=lambda x:x[2])
+
+# 這個等於上面的寫法
+scores.sort(key=func01(x))
+def func01(x):
+    return x[2]
 ```
 
 ```python
