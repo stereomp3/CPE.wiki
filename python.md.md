@@ -30,3 +30,18 @@ print("{:.3f}".format(f))
 print(round(f,3))
 ```
 
+queue
+```python
+import queue
+
+q = queue.Queue()
+q.put(1)  # append
+q.get()  # pop
+```
+
+```python
+dict = {}
+dict.key("1")
+list = []
+list.count("1")
+```
