@@ -41,7 +41,7 @@ q.get()  # pop
 
 ```python
 dict = {}
-dict.key("1")
+dict.__contains__("1")
 list = []
 list.count("1")
 ```
