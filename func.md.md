@@ -17,6 +17,11 @@
 > container.back() // 回傳最後一個元素的值
 
 > container.erase()  // 可以填入(index)，或是(begin(),end())
+```c
+string& erase (size_t pos = 0, size_t len = npos);
+iterator erase (iterator p);
+iterator erase (iterator first, iterator last);
+```
 
 > container.empty()  // 如果容器為空，就傳回true
 
