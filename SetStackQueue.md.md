@@ -33,6 +33,11 @@
    * `auto it = st.find(變數);  // 取得變量的迭代器` 
    * `變量名.count(變數);  // 變數是否存在set裡面`
 
+vector to set
+```c
+vector<int> nums;
+unordered_set<int> s(begin(nums), end(nums));   // insert every nums[i] in hashset
+```
 
 
 
