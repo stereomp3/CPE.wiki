@@ -45,3 +45,18 @@ dict.__contains__("1")
 list = []
 list.count("1")
 ```
+宣告初始大小
+```
+# 1 最快的方法
+a = [None] * 10
+# 2 第二快
+a = [None for _ in range(10)]
+# 3 最慢的方法
+a = []
+for _ in range(10):
+    a.append(None)
+
+# 這一般情況會比 1 慢，但在處裡大量資料的時候會比 1 快
+from numpy import empty
+a = empty(10)
+```
