@@ -20,6 +20,7 @@
 2. 添加
    * myvector.push_back() - 新增元素至 vector 的尾端，必要時會進行記憶體配置。
    * myvector.insert() - 插入一個或多個元素至 vector 內的任意位置。
+   * myvector.insert(myvector.begin()+i,a); - 在第 i+1 元素前面插入a
 
 3. 刪除
    * myvector.pop_back() - 刪除 vector 最尾端的元素。
