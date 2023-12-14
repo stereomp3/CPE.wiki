@@ -77,5 +77,16 @@ ptr = &num
 ```
    * 指標變數不論他只向的變數型態為何，都站4 bytes
 
+* 導入所有 C++ STD lib
+```c
+#include <bits/stdc++.h>
 
+using namespace std;
+
+int main()
+{
+
+}  
 ```
+
+* **遇到浮點數運算記得一定要使用 double 而不是 float**
