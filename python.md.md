@@ -60,3 +60,10 @@ for _ in range(10):
 from numpy import empty
 a = empty(10)
 ```
+> 解決 EOFerror (其實沒有解決 CPE 也會過)
+```python
+try:
+    # code
+except EOFError:
+    # break
+```
